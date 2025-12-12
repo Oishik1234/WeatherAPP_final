@@ -1,5 +1,4 @@
-/* This JavaScript File Targets the recommendation feature of the Search Bar. I used a youtube video to achieve this.
-I have added comments both for my own understanding and also to make it easily readable. */
+/* This JavaScript File Targets the recommendation feature of the Search Bar. I have added comments to make it readable.*/
 
 const resultsBox = document.querySelector(".result-box");
 const inputBox = document.getElementById("input-box");
@@ -63,8 +62,8 @@ inputBox.addEventListener("keydown", // action of physically pushing any key dow
 
     let listItems = resultsBox.querySelectorAll("li");
     // querySelectorAll is a DOM that allows you to search for elements using CSS selectors(here, list)
-    // It finds all elements that match the selector
-    // This is the CSS selector you are passing to the method. It tells JavaScript to look for all List Item elements (<li>).
+    // It finds all elements that match the selector.
+    // <li> is the CSS selector you are passing to the method. It tells JavaScript to look for all List Item elements (<li>).
 
     console.log(listItems); // The output is a NodeList, which is an array of all these li type objects
     console.log(listItems.length);
