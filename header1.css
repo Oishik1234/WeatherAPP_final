@@ -1,0 +1,113 @@
+/* This section targets the navigation bar */
+
+.header{
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+
+    background-color: #343434;
+    border-bottom: 1px solid rgb(240,240,240);
+    z-index: 100;
+}
+
+.hamburger-menu{
+    height:24px;
+    margin-left:24px;
+    margin-right:24px;
+    cursor: pointer;
+}
+
+.hamburger{
+    display:none;
+}
+
+.left-section{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.right-section{
+    width: 200px;
+    margin-right: 50px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    color: White;
+    cursor: pointer;
+}
+
+.weather-app-name{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3498db;
+    margin-left:25px;
+}
+
+.middle-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+
+@media (max-width: 750px) {
+
+    .right-section {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: -50px;
+        background: #2c3e50;
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .right-section.active {
+        display: flex;
+    }
+
+    .search:hover{
+        color: #3498db;
+        transition: 0.3s;
+    }
+
+    .Weather-navbar:hover{
+        color: #3498db;
+        transition: 0.3s;
+    }
+
+    .About:hover{
+        color: #3498db;
+        transition: 0.3s;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+
+}
